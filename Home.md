@@ -2,7 +2,7 @@ This repository only includes the code. I might add the schematics later.
 
 Main components:
 
-PIC12F683 which drives the LED circle via 8x74HC595 8-bit shift registers.
+PIC12F683 which drives the LED circle via 8 74HC595 8-bit shift registers.
 
 PIC16F690 drives the 7 segment display via transistor multiplexing.
 
