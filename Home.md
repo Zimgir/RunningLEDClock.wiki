@@ -6,7 +6,7 @@ PIC12F683 which drives the LED circle via 8x74HC595 8-bit shift registers.
 
 PIC16F690 drives the 7 segment display via transistor multiplexing.
 
-DS1307 Real Time clock keeps the time and gives the pulse to drive the LED circle.
+DS1307 real time clock keeps the time and gives the pulse to drive the LED circle.
 
 PIC16F690 has an I2C interface to the DS1307 RTC from which it reads the time and outputs it to the segment display.
 
